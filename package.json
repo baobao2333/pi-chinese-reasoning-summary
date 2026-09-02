@@ -1,6 +1,6 @@
 {
   "name": "pi-chinese-reasoning-summary",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Translate OpenAI reasoning summaries into Simplified Chinese in the Pi TUI using GPT-5.6 Luna.",
   "type": "module",
   "license": "MIT",
@@ -37,6 +37,14 @@
   "peerDependencies": {
     "@earendil-works/pi-ai": "*",
     "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-ai": {
+      "optional": true
+    },
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "jiti": "2.7.0"
