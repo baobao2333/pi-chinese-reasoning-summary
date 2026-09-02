@@ -1,0 +1,47 @@
+{
+  "name": "pi-chinese-reasoning-summary",
+  "version": "1.0.0",
+  "description": "Translate OpenAI reasoning summaries into Simplified Chinese in the Pi TUI using GPT-5.6 Luna.",
+  "type": "module",
+  "license": "MIT",
+  "author": "baobao2333",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baobao2333/pi-chinese-reasoning-summary.git"
+  },
+  "homepage": "https://github.com/baobao2333/pi-chinese-reasoning-summary#readme",
+  "bugs": {
+    "url": "https://github.com/baobao2333/pi-chinese-reasoning-summary/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "reasoning-summary",
+    "simplified-chinese",
+    "localization"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/index.test.cjs",
+    "check": "npm test"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/chinese-reasoning-summary.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "jiti": "2.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
